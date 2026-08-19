@@ -1,0 +1,379 @@
+.storyMain {
+  min-height: 100vh;
+  padding-top: 72px;
+  background-color: var(--bg-color);
+  transition: background-color var(--transition-slow) ease;
+}
+
+.banner {
+  background-color: #111F16;
+  color: #FAF9F5;
+  padding: 80px 0;
+  text-align: center;
+  border-bottom: 1px solid var(--border-gold);
+}
+
+.bannerContent {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.bannerTag {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--gold-color);
+  margin-bottom: 12px;
+  display: block;
+}
+
+.bannerTitle {
+  font-size: 3.5rem;
+  margin-bottom: 16px;
+  color: #FAF9F5;
+}
+
+@media (max-width: 768px) {
+  .bannerTitle {
+    font-size: 2.5rem;
+  }
+}
+
+.bannerSubtitle {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-style: italic;
+  line-height: 1.6;
+  opacity: 0.85;
+}
+
+/* Narrative section */
+.narrativeSection {
+  padding: 100px 0;
+}
+
+.introGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: center;
+}
+
+@media (max-width: 900px) {
+  .introGrid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+.introImageFrame {
+  position: relative;
+  height: 500px;
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+@media (max-width: 576px) {
+  .introImageFrame {
+    height: 350px;
+  }
+}
+
+.introImage {
+  object-fit: cover;
+}
+
+.imageOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(26, 51, 34, 0.2), transparent);
+}
+
+.goldBorder {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  border: 1px solid rgba(197, 168, 128, 0.4);
+  pointer-events: none;
+}
+
+.introText h2 {
+  font-size: 2.8rem;
+  color: var(--text-color);
+  margin-bottom: 24px;
+}
+
+.leadText {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-style: italic;
+  line-height: 1.6;
+  color: var(--gold-dark);
+  margin-bottom: 24px;
+}
+
+.introText p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+/* Philosophy Section */
+.philosophySection {
+  padding: 100px 0;
+  background-color: var(--bg-color-alt);
+  transition: background-color var(--transition-slow) ease;
+}
+
+.philosophyContent {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.goldTag {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--gold-dark);
+  margin-bottom: 12px;
+  display: block;
+}
+
+.philosophyTitle {
+  font-size: 2.8rem;
+  color: var(--text-color);
+  margin-bottom: 24px;
+}
+
+.philosophyText {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+.philosophyGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  text-align: left;
+  margin-top: 48px;
+}
+
+@media (max-width: 600px) {
+  .philosophyGrid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+.philoCard {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  padding: 32px;
+  box-shadow: var(--shadow-sm);
+  border-left: 3px solid var(--gold-color);
+  transition: background-color var(--transition-slow) ease, border-color var(--transition-slow) ease;
+}
+
+.philoCard h4 {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  color: var(--text-color);
+  margin-bottom: 12px;
+}
+
+.philoCard p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+/* Timeline */
+.timelineSection {
+  padding: 100px 0;
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.sectionTag {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--gold-dark);
+  margin-bottom: 8px;
+  display: block;
+}
+
+.sectionTitle {
+  font-size: 2.8rem;
+  color: var(--text-color);
+}
+
+.sectionDivider {
+  width: 60px;
+  height: 2px;
+  background-color: var(--gold-color);
+  margin: 16px auto 0 auto;
+}
+
+.timeline {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  padding-left: 32px;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 8px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: var(--border-color);
+}
+
+.timelineItem {
+  position: relative;
+  margin-bottom: 60px;
+}
+
+.timelineItem:last-child {
+  margin-bottom: 0;
+}
+
+.timelineDot {
+  position: absolute;
+  left: -32px;
+  top: 6px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background-color: var(--card-bg);
+  border: 4px solid var(--gold-color);
+  z-index: 2;
+  box-shadow: 0 0 0 4px var(--bg-color);
+}
+
+.timelineContent {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  padding: 32px;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s ease;
+}
+
+.timelineContent:hover {
+  border-color: var(--gold-color);
+  transform: translateY(-2px);
+}
+
+.timelineDate {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--gold-dark);
+  margin-bottom: 8px;
+  display: block;
+}
+
+.timelineContent h3 {
+  font-size: 1.5rem;
+  color: var(--text-color);
+  margin-bottom: 12px;
+}
+
+.timelineContent p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+/* CTA Section */
+.ctaSection {
+  padding: 80px 0 120px 0;
+}
+
+.ctaCard {
+  background-color: var(--primary-color);
+  color: var(--bg-color);
+  padding: 60px 40px;
+  text-align: center;
+  border-radius: 4px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.ctaCard::before {
+  content: '';
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  right: 8px;
+  bottom: 8px;
+  border: 1px solid var(--gold-color);
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+.ctaCard h2 {
+  font-size: 2.5rem;
+  color: var(--bg-color);
+  margin-bottom: 16px;
+}
+
+.ctaCard p {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  margin-bottom: 32px;
+  max-width: 600px;
+  opacity: 0.9;
+}
+
+.ctaButtons {
+  display: flex;
+  gap: 16px;
+}
+
+.ctaButtons :global(.btn-gold) {
+  color: var(--bg-color);
+}
+
+@media (max-width: 576px) {
+  .ctaButtons {
+    flex-direction: column;
+    width: 100%;
+    max-width: 250px;
+  }
+}
+
+/* Night modes */
+.night.banner {
+  background-color: #070A09;
+}
+
+.night.storyMain {
+  background-color: #0A0F0D;
+}
+
+.night.philosophySection {
+  background-color: #111A16;
+}

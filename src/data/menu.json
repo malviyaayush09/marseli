@@ -1,0 +1,2021 @@
+{
+  "breakfast": [
+    {
+      "category": "Breakfast Plates",
+      "subtitle": "Wholesome, satisfying classics crafted by Marseli for a hearty start to your day.",
+      "items": [
+        {
+          "name": "Classic English Breakfast",
+          "description": "Sausages, bacon, fried eggs or scrambled egg, hash browns, grilled tomato, mushrooms, baked beans, served with sourdough toast and butter.",
+          "price": {
+            "chicken": 450,
+            "pork": 470
+          },
+          "tags": [
+            "non-veg",
+            "pork-option",
+            "popular"
+          ]
+        },
+        {
+          "name": "All-American Breakfast",
+          "description": "Sausages, bacon, fried eggs, hash browns, grilled tomato, mushrooms, baked beans, and fluffy pancakes with butter & golden syrup.",
+          "price": {
+            "chicken": 470,
+            "pork": 490
+          },
+          "tags": [
+            "non-veg",
+            "pork-option"
+          ]
+        },
+        {
+          "name": "Morning Energizer Chicken",
+          "description": "House-made sourdough toast topped with poached eggs, chicken bacon, sausages, mushrooms, served with baked beans and rocket leaves salad.",
+          "price": 490,
+          "tags": [
+            "non-veg",
+            "chicken"
+          ]
+        },
+        {
+          "name": "Garden Breakfast",
+          "description": "House-made sourdough toast topped with crushed avocado, feta, fried eggs, served with baked beans, hash brown, and rocket leaves salad.",
+          "price": 450,
+          "tags": [
+            "eggitarian",
+            "veg-option"
+          ]
+        },
+        {
+          "name": "English Twist Chicken",
+          "description": "A lighter take on the classic with sausage, chicken bacon, baked beans, scrambled eggs, hash browns, pancake with butter, golden syrup, and seasonal cut fruits.",
+          "price": 450,
+          "tags": [
+            "non-veg",
+            "chicken"
+          ]
+        },
+        {
+          "name": "Classic Veggie Breakfast",
+          "description": "A hearty vegetarian option with hash browns, baked beans, mushrooms, cherry tomato, pancakes with butter, golden syrup, and seasonal cut fruits.",
+          "price": 390,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "The Big Bombay",
+          "description": "A fluffy 3-egg masala omelette cooked with cheese, grilled tomatoes, sautéed mushrooms, served alongside hearty baked beans, hash browns, and signature homemade maska bun.",
+          "price": 370,
+          "tags": [
+            "eggitarian"
+          ]
+        },
+        {
+          "name": "Breakfast Treats (Sharing for 2)",
+          "description": "A hearty sharing platter featuring a fluffy 3-egg cheese omelette, 2 chicken sausages, 2 pork sausages, 1 crispy chicken bacon, 1 pork bacon, golden hash browns, baked beans, sautéed mushrooms, with 4 slices of toast & butter.",
+          "price": 720,
+          "tags": [
+            "non-veg",
+            "pork",
+            "sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Smoothie Bowls",
+      "subtitle": "Refreshing, nutrient-rich bowls blended with vibrant fruits, finished with seasonal garnishes.",
+      "items": [
+        {
+          "name": "Avocado Bowl",
+          "description": "Silky, buttery avocado blended into a velvety base, topped with fresh garnishes for a nourishing twist.",
+          "price": 450,
+          "tags": [
+            "veg",
+            "healthy"
+          ]
+        },
+        {
+          "name": "Berry Bowl",
+          "description": "A tropical superfood blend, rich in antioxidants, topped with fresh fruits for a refreshing bite.",
+          "price": 480,
+          "tags": [
+            "veg",
+            "healthy"
+          ]
+        },
+        {
+          "name": "Mango Bowl",
+          "description": "Smooth, creamy mango purée topped with fresh tropical fruits — sunshine in a bowl.",
+          "price": 450,
+          "tags": [
+            "veg",
+            "healthy",
+            "seasonal"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Tartines",
+      "subtitle": "Rustic open-faced creations served on artisanal house-made sourdough with premium toppings.",
+      "items": [
+        {
+          "name": "Beetroot Tartine",
+          "description": "Rustic sourdough toast topped with beetroot cream, sliced avocado, and crumbled feta cheese.",
+          "price": 420,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Smoked Chicken & Avocado Tartine",
+          "description": "Tender smoked chicken layered with creamy avocado, crumbled feta cheese, and fresh garden greens on rustic sourdough toast.",
+          "price": 450,
+          "tags": [
+            "non-veg",
+            "chicken"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Eggs & Croissants",
+      "subtitle": "Warm toasted croissants and eggs made with house-crafted bakery products.",
+      "items": [
+        {
+          "name": "Eggs Florentine Royale",
+          "description": "Poached eggs on house-made toasted sourdough, with wilted spinach & silky hollandaise.",
+          "price": 290,
+          "tags": [
+            "eggitarian"
+          ]
+        },
+        {
+          "name": "Classic Eggs Benedict",
+          "description": "Poached eggs on house-made toasted ciabatta, topped with velvety hollandaise sauce.",
+          "price": 410,
+          "tags": [
+            "eggitarian"
+          ]
+        },
+        {
+          "name": "Chicken Ham Cheese Croissant Melt",
+          "description": "Buttery croissant made in-house, filled with chicken ham & melted cheese.",
+          "price": 370,
+          "tags": [
+            "non-veg",
+            "chicken",
+            "popular"
+          ]
+        },
+        {
+          "name": "Mushroom Cheese Croissant Melt",
+          "description": "Flaky house-made croissant layered with sautéed mushrooms & melted cheese.",
+          "price": 340,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Pork Ham and Cheese Croissant Melt",
+          "description": "Pork ham and cheese and fried egg in a house made French croissant.",
+          "price": 390,
+          "tags": [
+            "non-veg",
+            "pork"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "French Omelets with Toast",
+      "subtitle": "A classic, soft French-style omelet served with sourdough toast made in-house.",
+      "items": [
+        {
+          "name": "Spinach & Cheese Omelet",
+          "description": "Fluffy French omelet filled with fresh spinach and melted cheese, served with house-made sourdough toast.",
+          "price": 190,
+          "tags": [
+            "eggitarian"
+          ]
+        },
+        {
+          "name": "Masala Omelet",
+          "description": "Classic Indian-spiced French omelet with onions, green chilies, and fresh herbs, served with house-made sourdough toast.",
+          "price": 190,
+          "tags": [
+            "eggitarian",
+            "spicy"
+          ]
+        },
+        {
+          "name": "Mushroom & Cheese Omelet",
+          "description": "Delicate French omelet with sautéed mushrooms and melted cheese, served with house-made sourdough toast.",
+          "price": 200,
+          "tags": [
+            "eggitarian"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Bagels",
+      "subtitle": "Handcrafted bagels made in-house with indulgent fillings — a perfect balance of chew and flavor.",
+      "items": [
+        {
+          "name": "Avocado Cream Bagel",
+          "description": "Smashed avocado and cream cheese, delicately seasoned and spread over a freshly toasted bagel.",
+          "price": 370,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Smoked Salmon Avocado Bagel",
+          "description": "A timeless classic: silky smoked salmon paired with cream cheese, crushed avocado, and capers on a perfectly toasted bagel.",
+          "price": 540,
+          "tags": [
+            "non-veg",
+            "fish",
+            "premium"
+          ]
+        },
+        {
+          "name": "Signature Breakfast Bagel",
+          "description": "A hearty New York-style bagel stacked with grilled bacon, sausage, scrambled egg, melted cheese, and our house sauce.",
+          "price": 390,
+          "tags": [
+            "non-veg"
+          ]
+        },
+        {
+          "name": "Chicken Ham & Cheese Bagel",
+          "description": "Chicken ham layered with melted cheese inside a warm, golden-baked bagel.",
+          "price": 420,
+          "tags": [
+            "non-veg",
+            "chicken"
+          ]
+        },
+        {
+          "name": "Smoked Chicken Avocado Bagel",
+          "description": "Smoked chicken and crushed avocado with cream cheese, delicately seasoned in a toasted bagel.",
+          "price": 450,
+          "tags": [
+            "non-veg",
+            "chicken"
+          ]
+        },
+        {
+          "name": "Blueberry Cream Bagel",
+          "description": "Toasted bagel with cream cheese and blueberry compote.",
+          "price": 390,
+          "tags": [
+            "veg",
+            "sweet"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "French Toast & Pancakes",
+      "subtitle": "Decadent, airy brioche bread and fluffy golden stacks, topped with house-made creamy gelato.",
+      "items": [
+        {
+          "name": "Crème Brûlée French Toast",
+          "description": "Golden, crispy brioche toast with crème brûlée, blueberry coulis, fresh cream, and house-made gelato.",
+          "price": 420,
+          "tags": [
+            "veg",
+            "sweet"
+          ]
+        },
+        {
+          "name": "Berrylicious French Toast",
+          "description": "A medley of fresh seasonal berry compote with a touch of cream, topped with house-made gelato.",
+          "price": 450,
+          "tags": [
+            "veg",
+            "sweet"
+          ]
+        },
+        {
+          "name": "Nutella & Banana French Toast",
+          "description": "Lush Nutella spread over golden brioche, finished with caramelized banana, whipped cream, blueberry coulis, and gelato.",
+          "price": 420,
+          "tags": [
+            "veg",
+            "sweet",
+            "popular"
+          ]
+        },
+        {
+          "name": "Nutella Pancakes",
+          "description": "Soft, airy pancakes layered with rich chocolate hazelnut sauce, fresh cream, and house-made gelato.",
+          "price": 370,
+          "tags": [
+            "veg",
+            "sweet"
+          ]
+        },
+        {
+          "name": "Caramelized Banana Pancakes",
+          "description": "Golden pancakes topped with sweet caramelized banana slices and house-made gelato.",
+          "price": 390,
+          "tags": [
+            "veg",
+            "sweet"
+          ]
+        },
+        {
+          "name": "Italian Berry Pancakes",
+          "description": "Stacked pancakes topped with berry compote, fresh cream, and house-made gelato.",
+          "price": 390,
+          "tags": [
+            "veg",
+            "sweet"
+          ]
+        },
+        {
+          "name": "Toffee Apple Pancake",
+          "description": "Golden pancakes topped with cinnamon shredded apple compote and served with a rich and gooey toffee caramel sauce.",
+          "price": 390,
+          "tags": [
+            "veg",
+            "sweet"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Desserts",
+      "subtitle": "Decadent, handcrafted indulgences — from timeless classics to modern creations, each dessert is made to delight and linger with every bite.",
+      "items": [
+        {
+          "name": "Chocolate Feuillantine",
+          "description": "A refined French-inspired delight — crisp layers of praline feuillantine with rich chocolate mousse, finished with a glossy glaze.",
+          "price": 360,
+          "tags": [
+            "veg",
+            "sweet"
+          ]
+        },
+        {
+          "name": "Blueberry Cheesecake",
+          "description": "Velvety cheesecake layered over a buttery biscuit base, crowned with a compote of sweet-tart blueberries.",
+          "price": 420,
+          "tags": [
+            "veg",
+            "sweet",
+            "popular"
+          ]
+        },
+        {
+          "name": "Vanilla & Chocolate Slice",
+          "description": "A soft sponge slice layered with vanilla cream and silky chocolate ganache — simple, elegant, and comforting.",
+          "price": 270,
+          "tags": [
+            "veg",
+            "sweet"
+          ]
+        },
+        {
+          "name": "Tres Leches Cake",
+          "description": "A Latin classic — airy sponge soaked in three kinds of milk, topped with whipped cream for a melt-in-the-mouth finish.",
+          "price": 390,
+          "tags": [
+            "veg",
+            "sweet"
+          ]
+        },
+        {
+          "name": "Artisanal Gelato",
+          "description": "Silky-smooth Italian gelato in rotating seasonal flavors — light, refreshing, and indulgent. 2 scoops of any flavour.",
+          "price": 120,
+          "tags": [
+            "veg",
+            "sweet"
+          ]
+        },
+        {
+          "name": "Choco-Coconut Passion",
+          "description": "A tropical twist of creamy coconut and tangy passionfruit layered with decadent chocolate, perfectly balancing richness and freshness.",
+          "price": 390,
+          "tags": [
+            "veg",
+            "sweet"
+          ]
+        },
+        {
+          "name": "Basque Burnt Cheesecake",
+          "description": "Rustic and indulgent — caramelized on the outside, creamy and custard-like at the center, a true Spanish specialty.",
+          "price": 420,
+          "tags": [
+            "veg",
+            "sweet",
+            "premium"
+          ]
+        },
+        {
+          "name": "Chocolate Buttercream Slice",
+          "description": "Moist chocolate sponge generously layered with smooth, velvety chocolate buttercream.",
+          "price": 270,
+          "tags": [
+            "veg",
+            "sweet"
+          ]
+        }
+      ]
+    }
+  ],
+  "lunch": [
+    {
+      "category": "Croissants",
+      "subtitle": "Buttery, flaky French croissants baked fresh every morning.",
+      "items": [
+        {
+          "name": "Authentic French Butter Croissant",
+          "description": "A light, flaky, golden-baked croissant with layers of buttery perfection — baked fresh every morning.",
+          "price": 240,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Almond Croissant",
+          "description": "Delicate croissant filled with almond cream and topped with toasted almonds, offering a nutty, indulgent finish.",
+          "price": 295,
+          "tags": [
+            "veg",
+            "sweet"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Soups",
+      "subtitle": "Comforting, wholesome, and made fresh — paired with our house-baked bread.",
+      "items": [
+        {
+          "name": "Cream of Broccoli & Cheddar Soup",
+          "description": "A velvety blend of sharp cheddar and tender broccoli, offering savory warmth in every spoonful.",
+          "price": 250,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Golden Pumpkin Soup",
+          "description": "Creamy roasted pumpkin delicately spiced — golden, smooth, and deeply comforting.",
+          "price": 230,
+          "tags": [
+            "veg",
+            "healthy"
+          ]
+        },
+        {
+          "name": "Roasted Pepper Tomato and Avocado Soup",
+          "description": "Savoury, flavourful, and creamy roasted red pepper and tomato soup topped with fresh avocado.",
+          "price": 280,
+          "tags": [
+            "veg"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Starters & Quesadillas",
+      "subtitle": "Shareable plates that highlight bold flavors, artisanal produce, and crafted indulgence.",
+      "items": [
+        {
+          "name": "Truffle Parmesan Fries",
+          "description": "Golden fries tossed in aromatic white truffle oil and showered with shaved parmesan.",
+          "price": 320,
+          "tags": [
+            "veg",
+            "popular"
+          ]
+        },
+        {
+          "name": "Italian Bruschetta",
+          "description": "Rustic Focaccia topped with Stracciatella, balsamic-glazed cherry tomatoes, and basil.",
+          "price": {
+            "veg": 340,
+            "chicken": 440
+          },
+          "tags": [
+            "veg-option",
+            "chicken-option"
+          ]
+        },
+        {
+          "name": "Crispy Onion Rings",
+          "description": "Delicately battered onion rings fried to golden perfection, served with spicy mayo.",
+          "price": 270,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Whipped Feta Bruschetta",
+          "description": "Airy whipped feta and cream cheese with balsamic glazed cherry tomatoes, served with pesto toast.",
+          "price": 370,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Truffle Mushroom Arancini",
+          "description": "Crispy risotto balls filled with cheese and mushrooms, served with truffle-parmesan cream and marinara sauce.",
+          "price": 390,
+          "tags": [
+            "veg",
+            "premium"
+          ]
+        },
+        {
+          "name": "Grande Nachos",
+          "description": "Crisp tortilla chips layered with nacho cheese sauce, beans, salsa, and sour cream.",
+          "price": 350,
+          "tags": [
+            "veg",
+            "sharing"
+          ]
+        },
+        {
+          "name": "Spicy Potato Wedges",
+          "description": "Golden wedges with bold seasoning, served with salsa and sour cream.",
+          "price": 290,
+          "tags": [
+            "veg",
+            "spicy"
+          ]
+        },
+        {
+          "name": "Cheese & Egg Quesadilla",
+          "description": "Guacamole, scrambled egg, and cheese with spicy pepper aioli in a warm folded tortilla.",
+          "price": 340,
+          "tags": [
+            "eggitarian"
+          ]
+        },
+        {
+          "name": "Ham & Cheese Quesadilla",
+          "description": "Chicken ham, cheese, avocado, and spicy pepper aioli in a warm folded tortilla.",
+          "price": 360,
+          "tags": [
+            "non-veg"
+          ]
+        },
+        {
+          "name": "Fiery Buffalo Wings",
+          "description": "Crispy wings glazed in our house Frank buffalo sauce, served with blue cheese mayo.",
+          "price": 370,
+          "tags": [
+            "non-veg",
+            "spicy"
+          ]
+        },
+        {
+          "name": "Smoky BBQ Wings",
+          "description": "Fried wings glazed with smoky barbecue sauce, served with garlic mayo.",
+          "price": 370,
+          "tags": [
+            "non-veg"
+          ]
+        },
+        {
+          "name": "Signature Peri-Peri Wings",
+          "description": "Signature peri-peri seasoned fried wings with a fiery kick, served with garlic mayo.",
+          "price": 340,
+          "tags": [
+            "non-veg",
+            "spicy",
+            "popular"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Toasties & Paninis",
+      "subtitle": "Artisan sourdough toasties and paninis pressed to golden perfection.",
+      "items": [
+        {
+          "name": "Classic Cheddar Toastie",
+          "description": "Cheddar cheese and pesto in toasted sourdough bread served with rocket leaves salad.",
+          "price": 250,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Mushroom & Cheese Toastie",
+          "description": "Garlic-sautéed mushrooms with melted cheese in sourdough along with rocket leaves, pesto, and signature house sauce.",
+          "price": 320,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Chicken Ham & Cheese Toastie",
+          "description": "Smoked chicken ham and cheese on toasted sourdough bread served with rocket leaves salad.",
+          "price": 270,
+          "tags": [
+            "non-veg",
+            "chicken"
+          ]
+        },
+        {
+          "name": "Turkey Ham & Cheese Toastie",
+          "description": "Smoked turkey ham and cheese on a toasted sourdough bread served with rocket leaves salad.",
+          "price": 350,
+          "tags": [
+            "non-veg"
+          ]
+        },
+        {
+          "name": "Pork Ham & Cheese Toastie",
+          "description": "Pork ham and cheese on a toasted sourdough bread served with rocket leaves salad.",
+          "price": 350,
+          "tags": [
+            "non-veg",
+            "pork"
+          ]
+        },
+        {
+          "name": "BBQ Chicken Melt Panini",
+          "description": "Smoked BBQ chicken, relish, chili mayo, American cheese, red onions, and rocket leaves in pressed panini.",
+          "price": 450,
+          "tags": [
+            "non-veg",
+            "chicken"
+          ]
+        },
+        {
+          "name": "Tomato & Mozzarella Panini",
+          "description": "Warm pressed panini with fresh mozzarella, ripe tomato, balsamic glaze, and a hint of basil pesto.",
+          "price": 460,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Chicken Tikka Panini",
+          "description": "Boldly spiced chicken tikka with melted cheese, jalapeños, crispy red onions, rocket leaves, and tandoori mayo for a fiery kick.",
+          "price": 450,
+          "tags": [
+            "non-veg",
+            "chicken",
+            "spicy"
+          ]
+        },
+        {
+          "name": "Mediterranean Veggie Panini",
+          "description": "Char-grilled vegetables layered with creamy feta, fresh mozzarella, spinach, and basil pesto.",
+          "price": 430,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Classic Chicken and Avocado Melt",
+          "description": "Smoked grilled chicken layered with melted cheese, crispy red onions, pesto, and rocket leaves in a house-made ciabatta.",
+          "price": 470,
+          "tags": [
+            "non-veg",
+            "chicken"
+          ]
+        },
+        {
+          "name": "Paneer Tikka Panini",
+          "description": "Boldly spiced paneer tikka with melted cheese, jalapeños, crispy red onions, rocket leaves, and tandoori mayo for a fiery kick.",
+          "price": 450,
+          "tags": [
+            "veg",
+            "spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Italian Focaccia & Burgers",
+      "subtitle": "House-made artisan focaccia and stacked burgers in fresh brioche buns.",
+      "items": [
+        {
+          "name": "The Cubano Focaccia",
+          "description": "Smoked chicken and pork ham, fresh mozzarella, cheese slice, sweet pickles, and Dijon mustard mayo pressed in golden focaccia.",
+          "price": 490,
+          "tags": [
+            "non-veg",
+            "pork",
+            "popular"
+          ]
+        },
+        {
+          "name": "Turkey Caprese Focaccia",
+          "description": "Smoked turkey ham layered with sundried tomato pesto, fresh mozzarella, rocket leaves, and tomato slices.",
+          "price": 490,
+          "tags": [
+            "non-veg"
+          ]
+        },
+        {
+          "name": "Classic Caprese Focaccia",
+          "description": "House-made focaccia toasted and layered with fresh mozzarella, tomato, basil pesto, rocket leaves, and extra-virgin olive oil.",
+          "price": 450,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "The Paradiso Focaccia",
+          "description": "Chicken ham, creamy fresh mozzarella, tangy sun-dried tomatoes pesto, rocket leaves, cream cheese, finished with extra-virgin olive oil.",
+          "price": 470,
+          "tags": [
+            "non-veg",
+            "chicken"
+          ]
+        },
+        {
+          "name": "Magnifico Burrata Focaccia",
+          "description": "Grilled vegetables with olive tapenade, cream cheese, feta, rocket leaves, and fresh mozzarella for a light yet indulgent bite.",
+          "price": 450,
+          "tags": [
+            "veg",
+            "premium"
+          ]
+        },
+        {
+          "name": "Inferno Chicken Burger",
+          "description": "Crispy chicken fillet, jalapeños, crisp lettuce, and chili mayo in a toasted brioche, served with French fries.",
+          "price": 420,
+          "tags": [
+            "non-veg",
+            "chicken",
+            "spicy"
+          ]
+        },
+        {
+          "name": "Firebird Melt Burger",
+          "description": "Golden-fried chicken fillet topped with chili mayo, melted cheese, pickled jalapeños, and lettuce in a toasted brioche, served with French fries.",
+          "price": 430,
+          "tags": [
+            "non-veg",
+            "chicken",
+            "spicy"
+          ]
+        },
+        {
+          "name": "All-American Crunch Burger",
+          "description": "Crispy chicken fillet paired with a double cheese slice, sweet pickles, and chili cheese mayo in toasted brioche, served with French fries.",
+          "price": 440,
+          "tags": [
+            "non-veg",
+            "chicken"
+          ]
+        },
+        {
+          "name": "Seoul BBQ Chicken Burger",
+          "description": "Korean-inspired crispy chicken with barbeque glaze, layered with fresh slaw, cheese, and spicy mayo in a toasted brioche, served with French fries.",
+          "price": 440,
+          "tags": [
+            "non-veg",
+            "chicken"
+          ]
+        },
+        {
+          "name": "Royal Veggie Burger",
+          "description": "Golden veg patty with melted cheese, crisp lettuce, house gherkins, and chili-cheese mayo in a toasted brioche, served with French fries.",
+          "price": 360,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Zingy Paneer Burger",
+          "description": "Crispy paneer patty with chili mayo, fresh lettuce, and tomato in toasted brioche, served with French fries.",
+          "price": 410,
+          "tags": [
+            "veg"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Salads & Mains",
+      "subtitle": "Vibrant salads and classic European mains crafted with culinary finesse.",
+      "items": [
+        {
+          "name": "Burrata & Avocado Garden Bowl",
+          "description": "Fresh house-made burrata paired with ripe avocado, vine-ripened tomatoes, mixed lettuce, and basil, finished with extra-virgin olive oil and balsamic.",
+          "price": 460,
+          "tags": [
+            "veg",
+            "premium"
+          ]
+        },
+        {
+          "name": "Quinoa & Avocado Salad",
+          "description": "Protein-rich quinoa tossed with apple macedoine, bell peppers, chickpea, pomegranate, feta, cream cheese, and a light lemon drizzle.",
+          "price": 380,
+          "tags": [
+            "veg",
+            "healthy"
+          ]
+        },
+        {
+          "name": "Greek Salad",
+          "description": "Delicious combination of romaine lettuce, cucumber, tomatoes, black olives, red onions, bell peppers, and feta cheese tossed in a vinaigrette dressing.",
+          "price": 380,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Power Protein Salad",
+          "description": "Grilled chicken, boiled egg, toasted almonds, avocado, cherry tomatoes, onions, chickpeas, fava beans, and pomegranate layered over fresh greens with Italian dressing.",
+          "price": 380,
+          "tags": [
+            "non-veg",
+            "chicken",
+            "healthy"
+          ]
+        },
+        {
+          "name": "Classic Caesar Salad",
+          "description": "Crisp romaine lettuce, parmesan shavings, and golden croutons tossed in our house Caesar dressing.",
+          "price": {
+            "veg": 340,
+            "chicken": 380,
+            "salmon": 480
+          },
+          "tags": [
+            "veg-option",
+            "chicken-option",
+            "fish-option"
+          ]
+        },
+        {
+          "name": "Grilled Chicken with Mushroom Sauce",
+          "description": "Herb-marinated grilled chicken with velvety mushroom sauce, mashed potato, and seasonal vegetables.",
+          "price": 510,
+          "tags": [
+            "non-veg",
+            "chicken",
+            "popular"
+          ]
+        },
+        {
+          "name": "Mediterranean Grilled Fish",
+          "description": "Fresh fish fillet grilled to perfection, served with seasonal vegetables, mashed potatoes, and lemon-herb butter.",
+          "price": 525,
+          "tags": [
+            "non-veg",
+            "fish"
+          ]
+        },
+        {
+          "name": "Chicken Pizzaiola",
+          "description": "Crispy breaded chicken topped with San Marzano tomato sauce and melted mozzarella, served with spaghetti Napoli.",
+          "price": 540,
+          "tags": [
+            "non-veg",
+            "chicken"
+          ]
+        },
+        {
+          "name": "Fish & Chips",
+          "description": "Classic golden fried fish with hand-cut fries, green peas, and tartar dip.",
+          "price": 470,
+          "tags": [
+            "non-veg",
+            "fish"
+          ]
+        },
+        {
+          "name": "Grilled Peri Peri Chicken",
+          "description": "Grilled peri peri chicken served with roasted vegetables, mashed potato, and peri peri sauce.",
+          "price": 540,
+          "tags": [
+            "non-veg",
+            "chicken",
+            "spicy"
+          ]
+        },
+        {
+          "name": "Grilled Peri Peri Fish",
+          "description": "Grilled peri peri fish served with roasted vegetables, mashed potato, and peri peri sauce.",
+          "price": 525,
+          "tags": [
+            "non-veg",
+            "fish",
+            "spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Artisanal Pasta & Risotto",
+      "subtitle": "Served with garlic bread. Crafted with durum wheat pasta or Carnaroli arborio rice.",
+      "items": [
+        {
+          "name": "Creamy Alfredo",
+          "description": "Rich white sauce with aged Grana Padano and provolone, loaded with assorted vegetables.",
+          "price": 390,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Romano Arrabbiata",
+          "description": "A bold San Marzano tomato sauce with rocket leaves and assorted vegetables.",
+          "price": 340,
+          "tags": [
+            "veg",
+            "spicy"
+          ]
+        },
+        {
+          "name": "Pesto di Noci",
+          "description": "Basil and walnut pesto enriched with cream, parmesan, and assorted vegetables.",
+          "price": 420,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Aglio Olio Marseli",
+          "description": "Sundried tomatoes, marinara, and parmesan in a zesty classic olive oil and garlic sauce.",
+          "price": 410,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Sugo Rosa",
+          "description": "A perfect creamy pink blend of tomato and cream sauces with assorted vegetables.",
+          "price": 370,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Ravioli alla Rosa",
+          "description": "Spinach, ricotta, and corn ravioli in a creamy pink Sugo Rosa sauce, topped with parmesan cheese.",
+          "price": 470,
+          "tags": [
+            "veg",
+            "premium"
+          ]
+        },
+        {
+          "name": "Porcini Truffle Spaghetti",
+          "description": "Spaghetti in a velvety mushroom sauce with porcini mushrooms, truffle, and Grana Padano.",
+          "price": 520,
+          "tags": [
+            "veg",
+            "premium",
+            "popular"
+          ]
+        },
+        {
+          "name": "Marseli Signature Lasagna (Veg)",
+          "description": "Layers of pasta filled with roasted vegetables, tomato sauce, béchamel, and cheese — baked to golden perfection.",
+          "price": 470,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Marseli Signature Lasagna (Non-Veg)",
+          "description": "Layers of pasta filled with minced chicken, tomato sauce, béchamel, and cheese — baked to golden perfection.",
+          "price": 520,
+          "tags": [
+            "non-veg",
+            "chicken"
+          ]
+        },
+        {
+          "name": "Beetroot & Feta Fettuccine",
+          "description": "Creamy beetroot sauce with feta crumble and rocket leaves.",
+          "price": 470,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Gnocchi Italia",
+          "description": "Soft potato gnocchi in creamy pesto sauce, topped with Grana Padano.",
+          "price": 490,
+          "tags": [
+            "veg",
+            "premium"
+          ]
+        },
+        {
+          "name": "Wild Mushroom Risotto",
+          "description": "Carnaroli arborio rice with porcini mushroom, truffle oil, and parmesan cheese.",
+          "price": 520,
+          "tags": [
+            "veg",
+            "premium"
+          ]
+        },
+        {
+          "name": "Spaghetti Bolognese (Chicken)",
+          "description": "Spaghetti tossed in a slow-cooked chicken mince ragu in tomato sauce and fresh herbs.",
+          "price": 470,
+          "tags": [
+            "non-veg",
+            "chicken"
+          ]
+        },
+        {
+          "name": "Fettuccine Carbonara",
+          "description": "Classic Roman-style carbonara with crisp pork bacon, egg yolk, parmesan, and black pepper.",
+          "price": 490,
+          "tags": [
+            "non-veg",
+            "pork"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Sourdough Pizzas",
+      "subtitle": "Authentic Neapolitan-style 24-hour sourdough, San Marzano tomato sauce, and creamy buffalo mozzarella. Served with chili oil, marinara, and aioli for dipping.",
+      "items": [
+        {
+          "name": "Margherita",
+          "description": "House-made mozzarella, diced cheese, provolone, cherry tomatoes, fresh basil, and olive oil.",
+          "price": {
+            "eight_inch": 340,
+            "twelve_inch": 510
+          },
+          "tags": [
+            "veg",
+            "classic"
+          ]
+        },
+        {
+          "name": "Italian Roasted Veggie Pizza",
+          "description": "Zucchini, bell peppers, red onion, olive oil, fresh mozzarella, diced cheese, and aubergine.",
+          "price": {
+            "eight_inch": 390,
+            "twelve_inch": 595
+          },
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Marseli's Veggie Delight",
+          "description": "Cottage cheese, black and green olives, zucchini, feta, bell peppers, jalapeños, burrata, fresh mozzarella, diced cheese, truffle oil, and pesto.",
+          "price": {
+            "eight_inch": 390,
+            "twelve_inch": 595
+          },
+          "tags": [
+            "veg",
+            "premium"
+          ]
+        },
+        {
+          "name": "Truffle Mushroom Pizza",
+          "description": "Porcini mushrooms, button mushrooms, red onions, parmesan panko, truffle pesto, fresh mozzarella, diced cheese, olive oil, and burrata on a mushroom sauce base.",
+          "price": {
+            "eight_inch": 420,
+            "twelve_inch": 630
+          },
+          "tags": [
+            "veg",
+            "premium"
+          ]
+        },
+        {
+          "name": "Four Cheese Pizza",
+          "description": "A delightful white base blend of cheddar, parmesan, dolcelatte, and fresh mozzarella.",
+          "price": {
+            "eight_inch": 460,
+            "twelve_inch": 720
+          },
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Mexican Spicy Pizza",
+          "description": "Loaded with mozzarella and diced cheese, onion, capsicum, tomato, and spicy jalapeños.",
+          "price": {
+            "eight_inch": 390,
+            "twelve_inch": 620
+          },
+          "tags": [
+            "veg",
+            "spicy"
+          ]
+        },
+        {
+          "name": "Mediteranian Pizza",
+          "description": "Loaded with mozzarella, diced cheese, feta cheese, fresh spinach, sundried tomatoes, olives, jalapeños, capsicum, and onion.",
+          "price": {
+            "eight_inch": 370,
+            "twelve_inch": 590
+          },
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Farm House Pizza",
+          "description": "Loaded with mozzarella and diced cheese, olive, zucchini, green pepper, yellow peppers, and onion.",
+          "price": {
+            "eight_inch": 380,
+            "twelve_inch": 610
+          },
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Chicken Tikka Pizza",
+          "description": "Grilled chicken tikka with red onions, bell peppers, jalapeños, diced cheese, and fresh mozzarella.",
+          "price": {
+            "eight_inch": 420,
+            "twelve_inch": 620
+          },
+          "tags": [
+            "non-veg",
+            "chicken",
+            "spicy"
+          ]
+        },
+        {
+          "name": "Smoky BBQ Chicken Pizza",
+          "description": "Grilled barbecue chicken, sausage, green peppers, red onions, diced cheese, and fresh mozzarella.",
+          "price": {
+            "eight_inch": 420,
+            "twelve_inch": 620
+          },
+          "tags": [
+            "non-veg",
+            "chicken"
+          ]
+        },
+        {
+          "name": "Chicken Supreme",
+          "description": "Grilled chicken, mushrooms, sweet corn, red onions, Dice Cheese, Fresh mozzarella, and green peppers.",
+          "price": {
+            "eight_inch": 430,
+            "twelve_inch": 640
+          },
+          "tags": [
+            "non-veg",
+            "chicken"
+          ]
+        },
+        {
+          "name": "Chicken Hot Delight",
+          "description": "Grilled chicken, red onions, chilies, jalapeños, bell peppers, diced cheese, and fresh mozzarella.",
+          "price": {
+            "eight_inch": 420,
+            "twelve_inch": 620
+          },
+          "tags": [
+            "non-veg",
+            "chicken",
+            "spicy"
+          ]
+        },
+        {
+          "name": "Italian Chicken Pepperoni Pizza",
+          "description": "Pepperoni pizza loaded with diced cheese and fresh mozzarella.",
+          "price": {
+            "eight_inch": 460,
+            "twelve_inch": 680
+          },
+          "tags": [
+            "non-veg",
+            "chicken"
+          ]
+        },
+        {
+          "name": "Peri Peri Chicken Pizza",
+          "description": "Loaded with mozzarella cheese and diced cheese, peri peri chicken, green pepper, chili, and onion.",
+          "price": {
+            "eight_inch": 430,
+            "twelve_inch": 640
+          },
+          "tags": [
+            "non-veg",
+            "chicken",
+            "spicy"
+          ]
+        },
+        {
+          "name": "Mexican Hot Pizza",
+          "description": "Loaded with fresh mozzarella, diced cheese, red onions, mixed peppers, Mexican chili chicken, and pepperoni.",
+          "price": {
+            "eight_inch": 430,
+            "twelve_inch": 710
+          },
+          "tags": [
+            "non-veg",
+            "chicken",
+            "spicy"
+          ]
+        },
+        {
+          "name": "Pepperoni Passion Pizza",
+          "description": "Loaded with mozzarella and diced cheese, chicken pepperoni, chicken ham, black olives, and mushrooms.",
+          "price": {
+            "eight_inch": 430,
+            "twelve_inch": 710
+          },
+          "tags": [
+            "non-veg",
+            "chicken"
+          ]
+        },
+        {
+          "name": "Amigo Pizza",
+          "description": "Loaded with mozzarella and diced cheese, mixed peppers, fresh chili, grilled chicken, pepperoni, and jalapeños.",
+          "price": {
+            "eight_inch": 430,
+            "twelve_inch": 720
+          },
+          "tags": [
+            "non-veg",
+            "chicken",
+            "spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Garlic Bread",
+      "subtitle": "Authentic Neapolitan-style garlic bread — served with chili oil, marinara, and aioli for dipping.",
+      "items": [
+        {
+          "name": "Sundried Tomato & Olives Garlic Bread",
+          "description": "Toasted garlic bread finished with tangy sundried tomatoes and briny olives for a Mediterranean twist.",
+          "price": 299,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Mushroom & Cheese Garlic Bread",
+          "description": "Buttery garlic bread layered with sautéed mushrooms and gooey melted cheese.",
+          "price": 299,
+          "tags": [
+            "veg"
+          ]
+        },
+        {
+          "name": "Garlic Bread with Chicken",
+          "description": "Golden garlic bread topped with tender chicken and a layer of melted cheese for a hearty bite.",
+          "price": 360,
+          "tags": [
+            "non-veg",
+            "chicken"
+          ]
+        },
+        {
+          "name": "Chicken & Sundried Tomato Garlic Bread",
+          "description": "Golden garlic bread topped with tender chicken, tangy sundried tomatoes, and melted cheese.",
+          "price": 375,
+          "tags": [
+            "non-veg",
+            "chicken"
+          ]
+        },
+        {
+          "name": "Italian Pork Pepperoni Garlic Bread",
+          "description": "Crisp garlic bread layered with spicy Italian pork pepperoni and gooey mozzarella.",
+          "price": 395,
+          "tags": [
+            "non-veg",
+            "pork"
+          ]
+        },
+        {
+          "name": "Chicken and Jalapeños Garlic Bread",
+          "description": "Crisp garlic bread layered with spicy Italian chicken pepperoni, jalapeños, and gooey mozzarella.",
+          "price": 390,
+          "tags": [
+            "non-veg",
+            "chicken",
+            "spicy"
+          ]
+        },
+        {
+          "name": "Chicken Ham Garlic Bread",
+          "description": "Toasted garlic bread with savory chicken ham and a rich cheese topping.",
+          "price": 375,
+          "tags": [
+            "non-veg",
+            "chicken"
+          ]
+        },
+        {
+          "name": "Pork Ham & Jalapeños Garlic Bread",
+          "description": "Buttery garlic bread finished with smoky pork ham, spicy jalapeños, and melted cheese.",
+          "price": 440,
+          "tags": [
+            "non-veg",
+            "pork",
+            "spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Desserts",
+      "subtitle": "Decadent, handcrafted indulgences — from timeless classics to modern creations, each dessert is made to delight and linger with every bite.",
+      "items": [
+        {
+          "name": "Chocolate Feuillantine",
+          "description": "A refined French-inspired delight — crisp layers of praline feuillantine with rich chocolate mousse, finished with a glossy glaze.",
+          "price": 360,
+          "tags": [
+            "veg",
+            "sweet"
+          ]
+        },
+        {
+          "name": "Blueberry Cheesecake",
+          "description": "Velvety cheesecake layered over a buttery biscuit base, crowned with a compote of sweet-tart blueberries.",
+          "price": 420,
+          "tags": [
+            "veg",
+            "sweet",
+            "popular"
+          ]
+        },
+        {
+          "name": "Vanilla & Chocolate Slice",
+          "description": "A soft sponge slice layered with vanilla cream and silky chocolate ganache — simple, elegant, and comforting.",
+          "price": 270,
+          "tags": [
+            "veg",
+            "sweet"
+          ]
+        },
+        {
+          "name": "Tres Leches Cake",
+          "description": "A Latin classic — airy sponge soaked in three kinds of milk, topped with whipped cream for a melt-in-the-mouth finish.",
+          "price": 390,
+          "tags": [
+            "veg",
+            "sweet"
+          ]
+        },
+        {
+          "name": "Artisanal Gelato",
+          "description": "Silky-smooth Italian gelato in rotating seasonal flavors — light, refreshing, and indulgent. 2 scoops of any flavour.",
+          "price": 120,
+          "tags": [
+            "veg",
+            "sweet"
+          ]
+        },
+        {
+          "name": "Choco-Coconut Passion",
+          "description": "A tropical twist of creamy coconut and tangy passionfruit layered with decadent chocolate, perfectly balancing richness and freshness.",
+          "price": 390,
+          "tags": [
+            "veg",
+            "sweet"
+          ]
+        },
+        {
+          "name": "Basque Burnt Cheesecake",
+          "description": "Rustic and indulgent — caramelized on the outside, creamy and custard-like at the center, a true Spanish specialty.",
+          "price": 420,
+          "tags": [
+            "veg",
+            "sweet",
+            "premium"
+          ]
+        },
+        {
+          "name": "Chocolate Buttercream Slice",
+          "description": "Moist chocolate sponge generously layered with smooth, velvety chocolate buttercream.",
+          "price": 270,
+          "tags": [
+            "veg",
+            "sweet"
+          ]
+        }
+      ]
+    }
+  ],
+  "drinks": [
+    {
+      "category": "Espresso & Classics",
+      "subtitle": "Artisanal espresso roasted to perfection and pulled by expert baristas.",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Short, intense shot of pure coffee.",
+          "price": 140,
+          "tags": [
+            "hot",
+            "coffee"
+          ]
+        },
+        {
+          "name": "Macchiato",
+          "description": "Espresso marked with a dollop of warm foam.",
+          "price": 160,
+          "tags": [
+            "hot",
+            "coffee"
+          ]
+        },
+        {
+          "name": "Americano",
+          "description": "Rich espresso diluted with hot water, or served over ice.",
+          "price": 180,
+          "tags": [
+            "hot",
+            "iced",
+            "coffee"
+          ]
+        },
+        {
+          "name": "Flat White",
+          "description": "Double espresso topped with thin, velvety microfoam.",
+          "price": 180,
+          "tags": [
+            "hot",
+            "coffee"
+          ]
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Balanced espresso with equal parts steamed milk and foam.",
+          "price": 200,
+          "tags": [
+            "hot",
+            "coffee",
+            "popular"
+          ]
+        },
+        {
+          "name": "Caffè Latte",
+          "description": "Creamy espresso with steamed milk and a thin layer of foam, hot or iced.",
+          "price": 210,
+          "tags": [
+            "hot",
+            "iced",
+            "coffee"
+          ]
+        },
+        {
+          "name": "Caffè Mocha",
+          "description": "Espresso with dark cocoa syrup and steamed milk.",
+          "price": 230,
+          "tags": [
+            "hot",
+            "coffee"
+          ]
+        },
+        {
+          "name": "Espresso Con Panna",
+          "description": "A bold espresso crowned with a generous dollop of whipped cream.",
+          "price": 190,
+          "tags": [
+            "hot",
+            "coffee"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Brew Bar",
+      "subtitle": "Single-origin pour-over and manual brew methods for the coffee connoisseur.",
+      "items": [
+        {
+          "name": "V60",
+          "description": "A clean, aromatic pour-over brew through a ceramic V60 dripper — available hot or cold.",
+          "price": 300,
+          "tags": [
+            "hot",
+            "iced",
+            "coffee",
+            "premium"
+          ]
+        },
+        {
+          "name": "Aeropress",
+          "description": "Full-bodied, smooth coffee brewed under gentle pressure using the AeroPress method.",
+          "price": 300,
+          "tags": [
+            "hot",
+            "coffee",
+            "premium"
+          ]
+        },
+        {
+          "name": "French Press",
+          "description": "Rich, full-flavored immersion brew with a bold body and natural oils.",
+          "price": 270,
+          "tags": [
+            "hot",
+            "coffee"
+          ]
+        },
+        {
+          "name": "Syphon",
+          "description": "Theatrical vacuum-brewed coffee with a delicate, tea-like clarity and refined flavors.",
+          "price": 330,
+          "tags": [
+            "hot",
+            "coffee",
+            "premium"
+          ]
+        },
+        {
+          "name": "Mokapot",
+          "description": "Stovetop-brewed coffee with a rich, bold flavor reminiscent of Italian tradition.",
+          "price": 270,
+          "tags": [
+            "hot",
+            "coffee"
+          ]
+        },
+        {
+          "name": "Tricolate",
+          "description": "Precision-brewed pour-over using the Tricolate brewer for an exceptionally clean and nuanced cup.",
+          "price": 330,
+          "tags": [
+            "hot",
+            "coffee",
+            "premium"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Hot & Cold Chocolates",
+      "subtitle": "Rich, indulgent chocolate beverages made with premium Belgian chocolate.",
+      "items": [
+        {
+          "name": "Classic Hot Chocolate",
+          "description": "Steamed milk whisked with rich Belgian chocolate ganache.",
+          "price": 280,
+          "tags": [
+            "hot",
+            "sweet"
+          ]
+        },
+        {
+          "name": "S'mores Hot Chocolate",
+          "description": "Classic hot chocolate topped with toasted marshmallows and graham crackers.",
+          "price": 350,
+          "tags": [
+            "hot",
+            "sweet",
+            "premium"
+          ]
+        },
+        {
+          "name": "Strawberry Cold Chocolate",
+          "description": "Creamy chilled chocolate milk layered with fresh strawberry purée.",
+          "price": 320,
+          "tags": [
+            "iced",
+            "sweet"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Teas",
+      "subtitle": "Fine loose-leaf teas and refreshing iced tea infusions.",
+      "items": [
+        {
+          "name": "English Breakfast Tea",
+          "description": "A full-bodied, robust black tea blend — the classic morning cup.",
+          "price": 140,
+          "tags": [
+            "hot"
+          ]
+        },
+        {
+          "name": "Chamomile Tea",
+          "description": "Soothing floral chamomile infusion for calm and relaxation.",
+          "price": 130,
+          "tags": [
+            "hot",
+            "healthy"
+          ]
+        },
+        {
+          "name": "Iced Tea",
+          "description": "Refreshing chilled tea available in Lemon, Peach, Elderflower, and Passion Fruit flavors.",
+          "price": 210,
+          "tags": [
+            "iced"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Signature Lattes & Matcha",
+      "subtitle": "Curated milk and matcha infusions for unique flavor profiles.",
+      "items": [
+        {
+          "name": "Pistachio Latte",
+          "description": "Rich espresso with steamed milk and house-made sweet pistachio paste, hot or cold.",
+          "price": 290,
+          "tags": [
+            "hot",
+            "iced",
+            "popular"
+          ]
+        },
+        {
+          "name": "Spanish Latte",
+          "description": "Espresso balanced with sweet condensed milk and textured steamed milk.",
+          "price": 290,
+          "tags": [
+            "hot"
+          ]
+        },
+        {
+          "name": "Matcha Latte",
+          "description": "Pure Japanese Uji matcha whisked with steamed milk, hot or iced.",
+          "price": 220,
+          "tags": [
+            "hot",
+            "iced",
+            "healthy"
+          ]
+        },
+        {
+          "name": "Vietnamese Matcha",
+          "description": "Japanese matcha blended with sweetened condensed milk for a bold, creamy twist.",
+          "price": 280,
+          "tags": [
+            "iced"
+          ]
+        },
+        {
+          "name": "Coconut Matcha",
+          "description": "Chilled Japanese matcha layered over refreshing sweetened coconut water and ice.",
+          "price": 340,
+          "tags": [
+            "iced",
+            "healthy"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Instagrammable & Mocktails",
+      "subtitle": "Visually stunning signature concoctions and alcohol-free highlights.",
+      "items": [
+        {
+          "name": "Espresso Tonic",
+          "description": "Chilled tonic water poured over ice, crowned with a floating shot of double espresso.",
+          "price": 270,
+          "tags": [
+            "iced",
+            "coffee"
+          ]
+        },
+        {
+          "name": "Black Coconutty Coffee",
+          "description": "Espresso shaken with sweet coconut syrup and served over ice.",
+          "price": 310,
+          "tags": [
+            "iced",
+            "coffee"
+          ]
+        },
+        {
+          "name": "Raspberry Matcha",
+          "description": "Layers of raspberry purée, cold milk, and vibrant green matcha.",
+          "price": 320,
+          "tags": [
+            "iced",
+            "popular"
+          ]
+        },
+        {
+          "name": "Smashed Spicy Cherry Tonic",
+          "description": "Smashed spicy cherry with tonic water on a tea base — bold, fizzy, and unexpected.",
+          "price": 270,
+          "tags": [
+            "iced",
+            "spicy"
+          ]
+        },
+        {
+          "name": "Blue Pea Tea Lemonade",
+          "description": "Vibrant butterfly pea tea poured over freshly squeezed lemonade, changing colors from blue to purple.",
+          "price": 280,
+          "tags": [
+            "iced"
+          ]
+        },
+        {
+          "name": "Lavender Tonic",
+          "description": "Fragrant lavender reduction with tonic water, lime, and ice.",
+          "price": 270,
+          "tags": [
+            "iced"
+          ]
+        },
+        {
+          "name": "Strawberry Lemonade Tonic",
+          "description": "Refreshing strawberry lemonade infused with sparkling tonic water.",
+          "price": 260,
+          "tags": [
+            "iced"
+          ]
+        },
+        {
+          "name": "Spicy Watermelon Margarita Mocktail",
+          "description": "Fresh watermelon juice shaken with lime, chili syrup, and a spiced salt rim.",
+          "price": 280,
+          "tags": [
+            "iced",
+            "spicy"
+          ]
+        },
+        {
+          "name": "Yummy Berry",
+          "description": "A vibrant berry mocktail bursting with fresh mixed berries and a citrus twist.",
+          "price": 290,
+          "tags": [
+            "iced"
+          ]
+        },
+        {
+          "name": "Belgian Mango Colada",
+          "description": "Creamy mango blended with Belgian chocolate and coconut for a tropical indulgence.",
+          "price": 320,
+          "tags": [
+            "iced",
+            "sweet"
+          ]
+        },
+        {
+          "name": "Orange Heaven",
+          "description": "A refreshing citrus mocktail with fresh orange and a fizzy twist.",
+          "price": 290,
+          "tags": [
+            "iced"
+          ]
+        },
+        {
+          "name": "Princess and the Pea Flower",
+          "description": "A magical butterfly pea flower mocktail with a color-changing citrus finish.",
+          "price": 280,
+          "tags": [
+            "iced"
+          ]
+        },
+        {
+          "name": "Kiwi-Kick Mango Pop",
+          "description": "Zesty kiwi and ripe mango blended into a fizzy, refreshing pop.",
+          "price": 290,
+          "tags": [
+            "iced"
+          ]
+        },
+        {
+          "name": "Apricot Breeze",
+          "description": "A light and fruity apricot mocktail with subtle herbal notes.",
+          "price": 270,
+          "tags": [
+            "iced"
+          ]
+        },
+        {
+          "name": "Dragonfruit Mango Slush",
+          "description": "Exotic dragonfruit and mango blended into a vibrant frozen slush.",
+          "price": 320,
+          "tags": [
+            "iced"
+          ]
+        },
+        {
+          "name": "Pomme Apple Splash",
+          "description": "Crisp apple and pomegranate blended into a refreshing sparkling splash.",
+          "price": 320,
+          "tags": [
+            "iced"
+          ]
+        },
+        {
+          "name": "Pista Manzastachio",
+          "description": "A unique pistachio and apple fusion mocktail with a creamy, nutty finish.",
+          "price": 340,
+          "tags": [
+            "iced",
+            "premium"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Cold Brews",
+      "subtitle": "Slow-steeped for 18 hours, resulting in a smooth, bold, and naturally sweet coffee.",
+      "items": [
+        {
+          "name": "Classic Cold Brew",
+          "description": "Smooth and bold — our signature 18-hour cold-steeped coffee served over ice.",
+          "price": 240,
+          "tags": [
+            "iced",
+            "coffee"
+          ]
+        },
+        {
+          "name": "Vietnamese Coconut Cold Brew",
+          "description": "Cold brew coffee enriched with sweet condensed milk and coconut cream.",
+          "price": 320,
+          "tags": [
+            "iced",
+            "coffee",
+            "popular"
+          ]
+        },
+        {
+          "name": "Cranberry Cold Brew",
+          "description": "Smooth cold brew paired with tangy cranberry syrup for a fruity twist.",
+          "price": 280,
+          "tags": [
+            "iced",
+            "coffee"
+          ]
+        },
+        {
+          "name": "Lavender Cold Brew",
+          "description": "Cold brew infused with delicate lavender for a floral, aromatic finish.",
+          "price": 280,
+          "tags": [
+            "iced",
+            "coffee"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Cold Coffee",
+      "subtitle": "Classic chilled coffee beverages for a refreshing pick-me-up.",
+      "items": [
+        {
+          "name": "Classic Cold Coffee",
+          "description": "Chilled coffee blended with milk and ice — smooth, creamy, and refreshing.",
+          "price": 220,
+          "tags": [
+            "iced",
+            "coffee"
+          ]
+        },
+        {
+          "name": "Vietnamese Cold Coffee",
+          "description": "Bold espresso paired with rich condensed milk and poured over ice — sweet and intense.",
+          "price": 240,
+          "tags": [
+            "iced",
+            "coffee"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Affogato",
+      "subtitle": "The Italian art of drowning — a scoop of creamy gelato meets a shot of hot espresso.",
+      "items": [
+        {
+          "name": "Classic Affogato",
+          "description": "A scoop of vanilla gelato drowned in a shot of hot espresso — simple and sublime.",
+          "price": 240,
+          "tags": [
+            "hot",
+            "coffee",
+            "sweet"
+          ]
+        },
+        {
+          "name": "Pistachio Affogato",
+          "description": "Rich pistachio gelato drowned in a shot of hot espresso with crushed pistachios.",
+          "price": 380,
+          "tags": [
+            "hot",
+            "coffee",
+            "sweet",
+            "premium"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Juices & Shakes",
+      "subtitle": "100% fresh pressed juices and rich milkshakes.",
+      "items": [
+        {
+          "name": "Classic ABC Juice",
+          "description": "Fresh pressed blend of apple, beetroot, and carrot — highly nutritious.",
+          "price": 280,
+          "tags": [
+            "iced",
+            "healthy"
+          ]
+        },
+        {
+          "name": "Valencia Orange Juice",
+          "description": "Freshly squeezed sweet Valencia oranges, served cold.",
+          "price": 280,
+          "tags": [
+            "iced",
+            "healthy"
+          ]
+        },
+        {
+          "name": "Watermelon Juice",
+          "description": "Fresh pressed watermelon juice — hydrating and naturally sweet.",
+          "price": 270,
+          "tags": [
+            "iced",
+            "healthy"
+          ]
+        },
+        {
+          "name": "Clean Green Juice",
+          "description": "A revitalizing green juice blend — nutrient-packed and refreshing.",
+          "price": 290,
+          "tags": [
+            "iced",
+            "healthy"
+          ]
+        },
+        {
+          "name": "Triple Berry Shake",
+          "description": "Chilled milk blended with strawberries, blueberries, and raspberries.",
+          "price": 320,
+          "tags": [
+            "iced",
+            "sweet"
+          ]
+        },
+        {
+          "name": "Vanilla Milkshake",
+          "description": "Classic creamy milkshake blended with smooth vanilla gelato.",
+          "price": 270,
+          "tags": [
+            "iced",
+            "sweet"
+          ]
+        },
+        {
+          "name": "Salted Caramel Milkshake",
+          "description": "Indulgent milkshake blended with rich salted caramel and creamy gelato.",
+          "price": 310,
+          "tags": [
+            "iced",
+            "sweet"
+          ]
+        },
+        {
+          "name": "Oreo Milkshake",
+          "description": "Thick milkshake blended with crushed Oreo cookies and creamy vanilla gelato.",
+          "price": 320,
+          "tags": [
+            "iced",
+            "sweet"
+          ]
+        },
+        {
+          "name": "Nutella & Hazelnut Shake",
+          "description": "Thick milkshake blended with creamy Nutella, hazelnut spread, and vanilla gelato.",
+          "price": 260,
+          "tags": [
+            "iced",
+            "sweet",
+            "popular"
+          ]
+        },
+        {
+          "name": "Peanut Butter & Brownie Shake",
+          "description": "Rich shake blended with smooth peanut butter and chunks of house-baked fudge brownie.",
+          "price": 270,
+          "tags": [
+            "iced",
+            "sweet"
+          ]
+        }
+      ]
+    }
+  ]
+}

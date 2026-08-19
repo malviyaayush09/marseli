@@ -1,0 +1,307 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  z-index: 1000;
+  transition: all var(--transition-speed) cubic-bezier(0.16, 1, 0.3, 1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  /* Liquid glass — translucent tint + subtle vertical sheen */
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(255, 255, 255, 0.55) 0%,
+      rgba(240, 232, 216, 0.32) 55%,
+      rgba(240, 232, 216, 0.22) 100%
+    );
+  background-color: rgba(240, 232, 216, 0.18);
+  backdrop-filter: blur(28px) saturate(200%) brightness(1.08);
+  -webkit-backdrop-filter: blur(28px) saturate(200%) brightness(1.08);
+  /* Specular top edge + inner rim + soft float shadow */
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.7),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.12),
+    0 8px 32px rgba(0, 0, 0, 0.06);
+}
+
+.scrolled {
+  height: 62px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.7),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.12),
+    0 10px 36px rgba(0, 0, 0, 0.10);
+}
+
+.night {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(56, 62, 56, 0.55) 0%,
+      rgba(12, 16, 14, 0.34) 55%,
+      rgba(12, 16, 14, 0.22) 100%
+    );
+  background-color: rgba(12, 16, 14, 0.18);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.04),
+    0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+.night.scrolled {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.04),
+    0 10px 36px rgba(0, 0, 0, 0.45);
+}
+
+/* Force light text/icons on the dark glass, independent of the theme's
+   --text-color (so it stays legible when forced dark over the hero in day mode). */
+.night .navLink,
+.night .themeToggle,
+.night .cartBtn {
+  color: #F5F3EE;
+}
+
+.night .hamburger span {
+  background-color: #F5F3EE;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+}
+
+/* Override the global .container cap so the navbar stretches edge-to-edge.
+   More specific (.navbar .container) so it beats the global rule. */
+.navbar .container {
+  max-width: 100%;
+  width: 100%;
+  padding: 0 clamp(16px, 4vw, 64px);
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.logoContainer:hover {
+  transform: scale(1.03);
+}
+
+.logoImage {
+  width: auto;
+  height: 44px;
+  object-fit: contain;
+  transition: filter var(--transition-speed) ease, height var(--transition-speed) ease;
+}
+
+.scrolled .logoImage {
+  height: 39px;
+}
+
+@media (max-width: 768px) {
+  .logoImage {
+    height: 38px;
+  }
+  .scrolled .logoImage {
+    height: 33px;
+  }
+}
+
+.logoGold {
+  filter: invert(72%) sepia(21%) saturate(541%) hue-rotate(357deg) brightness(98%) contrast(92%);
+}
+
+/* Day mode: cream logo is invisible on the light navbar, so render it dark */
+.logoDark {
+  filter: brightness(0) saturate(100%) invert(11%) sepia(18%) saturate(1200%) hue-rotate(345deg) brightness(95%) contrast(90%);
+}
+
+.desktopNav {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(20px, 3vw, 40px);
+  margin: 0 clamp(16px, 3vw, 48px);
+  transition: all 0.3s ease;
+}
+
+.navLink {
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-color);
+  padding: 8px 0;
+  position: relative;
+  opacity: 0.75;
+  transition: opacity 0.25s ease, color 0.25s ease;
+}
+
+/* Nav link hover underline */
+.navLink::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--gold-color);
+  transition: width 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.navLink:hover {
+  opacity: 1;
+  color: var(--text-color);
+}
+
+.navLink:hover::after {
+  width: 100%;
+}
+
+.activeLink {
+  opacity: 1;
+  font-weight: 600;
+}
+
+.activeLink::after {
+  width: 100%;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Icon buttons */
+.themeToggle, .cartBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  color: var(--text-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.themeToggle:hover, .cartBtn:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  color: var(--gold-color);
+  transform: scale(1.05);
+}
+
+.cartBadge {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  background-color: var(--gold-color);
+  color: #1C1917;
+  font-size: 0.65rem;
+  font-weight: 700;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--bg-color);
+  animation: pulseGold 2.5s infinite;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 24px;
+  height: 18px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 1100;
+}
+
+.hamburger span {
+  width: 100%;
+  height: 2px;
+  background-color: var(--text-color);
+  transition: all 0.35s ease;
+  border-radius: 1px;
+}
+
+@media (max-width: 768px) {
+  .desktopNav {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .activeHamburger span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+
+  .activeHamburger span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .activeHamburger span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+}
+
+/* Mobile Drawer */
+.mobileMenu {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 100%;
+  height: 100vh;
+  background-color: var(--bg-color);
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: right 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.mobileMenuVisible {
+  right: 0;
+}
+
+.mobileLinks {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  width: 100%;
+}
+
+.mobileLink {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  letter-spacing: 0.04em;
+  color: var(--text-color);
+  opacity: 0.7;
+  transition: opacity 0.3s ease, color 0.3s ease;
+}
+
+.mobileLink:hover, .activeMobileLink {
+  opacity: 1;
+  color: var(--gold-color);
+}
