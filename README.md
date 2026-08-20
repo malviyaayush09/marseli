@@ -35,7 +35,7 @@ marseli/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/nikkvd/marseli.git
+   git clone https://github.com/malviyaayush09/marseli.git
    cd marseli
    ```
 
@@ -67,3 +67,31 @@ If you are a backend engineer or developer taking over this project to integrate
 ---
 
 *Designed and engineered for the ultimate digital cafe experience.*
+
+---
+
+## Credits & provenance
+
+The original frontend for Marseli Cafe Patisserie was written by
+**[@nikkvd](https://github.com/nikkvd)** — see `github.com/nikkvd/marseli`.
+This repository is a fork of that work; the application code is unchanged.
+
+No licence was supplied with the original source. If you intend to reuse,
+redistribute or build on this code, ask the original author first.
+
+### What differs from the original
+
+Asset optimisation only, no behavioural changes:
+
+- The 194 referenced images were resized to a maximum of 1600px and
+  converted to WebP, and their references updated. `public/images` went from
+  980 MB to 15.3 MB, which took LCP on the reservations page from 14.9s to
+  3.3s on throttled mobile.
+- 160 images that nothing referenced (497 MB) were moved to a gitignored
+  `_archive/` directory rather than deleted.
+- The five source menu PDFs at the repository root are gitignored — they are
+  documents rather than application assets.
+
+Full-resolution masters are not in this repository, deliberately: git stores
+every version of every binary permanently, so committing them would burden
+every clone forever and could only be undone with a history rewrite.
