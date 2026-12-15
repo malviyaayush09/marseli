@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Cormorant_Garamond, Outfit } from "next/font/google";
 import "./globals.css";
 import { AppProvider } from "@/context/AppContext";
+import { Analytics } from "@vercel/analytics/next";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -117,6 +118,16 @@ export default function RootLayout({
         <AppProvider>
           {children}
         </AppProvider>
+        {/*
+          There was no analytics of any kind on this site -- no GA4, no Tag
+          Manager, nothing -- so there was no way to tell whether any SEO work
+          changed anything. Vercel's own, because it needs no account, no
+          cookie banner and no third-party script.
+
+          It stays inert until Web Analytics is switched on in the project's
+          Vercel dashboard.
+        */}
+        <Analytics />
       </body>
     </html>
   );
