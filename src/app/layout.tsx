@@ -75,6 +75,7 @@ const STRUCTURED_DATA = {
   description:
     "European café and patisserie in HSR Layout, Bengaluru, serving slow sourdough, handcrafted cheese, pastries and speciality coffee.",
   telephone: "+917090779933",
+  email: "hsrmarseli@breadandbeanstudio.com",
   address: {
     "@type": "PostalAddress",
     streetAddress: "24th Main Road, 1st Sector, HSR Layout",
@@ -94,7 +95,10 @@ const STRUCTURED_DATA = {
   servesCuisine: ["European", "Bakery", "Coffee"],
   hasMenu: `${SITE}/menu`,
   acceptsReservations: `${SITE}/reserve`,
-  sameAs: ["https://www.instagram.com/marselicafe"],
+  sameAs: [
+    "https://www.instagram.com/marselicafe",
+    "https://facebook.com/marselicafe",
+  ],
 };
 
 export default function RootLayout({
