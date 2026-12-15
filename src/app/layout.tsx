@@ -40,6 +40,9 @@ export const metadata: Metadata = {
   applicationName: "Marseli",
   authors: [{ name: "Chef Suresh Muppala" }],
   alternates: { canonical: "/" },
+  // Proves ownership of marselicafe.com to Google Search Console. Public by
+  // design -- it is served in the HTML of every page.
+  verification: { google: "8aGAXFMlUcwphh2L1BRfGewzVpvES8MdB8PBicN-QcA" },
   icons: { icon: "/images/logos/thumbnail.webp" },
   openGraph: {
     type: "website",
