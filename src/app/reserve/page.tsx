@@ -262,7 +262,7 @@ export default function ReservePage() {
                         <strong>Grace Period:</strong> Tables are held for a maximum of 15 minutes from the reserved time slot. Please notify us if you are running late.
                       </li>
                       <li>
-                        <strong>Large Gatherings:</strong> For reservations of more than 8 guests, please dial our booking desk directly at +91 98765 43210.
+                        <strong>Large Gatherings:</strong> For reservations of more than 8 guests, please dial our booking desk directly at +91 70907 79933.
                       </li>
                       <li>
                         <strong>Special Themes:</strong> Custom cake orders require a minimum 24-hour advance notice.
@@ -274,9 +274,9 @@ export default function ReservePage() {
                       <p>
                         <strong>Address:</strong>
                         <br />
-                        12, Kensington Lane, near Town Square,
+                        24th Main Road, 1st Sector, HSR Layout,
                         <br />
-                        Bangalore, India
+                        Bengaluru, Karnataka 560102
                       </p>
                       <p style={{ marginTop: "16px" }}>
                         <strong>Opening Hours:</strong>
@@ -291,7 +291,7 @@ export default function ReservePage() {
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#C5A880" stroke="#1A3322" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
                       </div>
                       <span>Marseli Patisserie & Cafe</span>
-                      <small>Kensington Lane, Bangalore</small>
+                      <small>24th Main Road, HSR Layout</small>
                     </div>
                   </div>
                 </div>

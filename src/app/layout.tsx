@@ -15,25 +15,86 @@ const outfit = Outfit({
   variable: "--font-sans",
 });
 
+/**
+ * The site had one title and one description for all four routes, so Google
+ * saw four pages that looked identical. Each route now sets its own in its
+ * own layout.tsx -- the pages are client components and cannot export
+ * metadata themselves.
+ *
+ * metadataBase matters more than it looks: without it the og:image resolved
+ * against marseli-nine.vercel.app, an old preview domain, so every shared
+ * link pulled its picture from an address that is not the cafe's.
+ */
+export const SITE = "https://marselicafe.com";
+
 export const metadata: Metadata = {
-  title: "Marseli | Café Patisserie",
-  description: "Experience slow sourdoughs, handcrafted cheese, delicate pastries, and exceptional brew bar selections inspired by European cafe culture.",
-  keywords: ["Marseli", "Cafe", "Patisserie", "Sourdough", "Coffee", "Bakery", "European Cafe"],
-  authors: [{ name: "Chef Suresh Muppala" }],
-  icons: {
-    icon: "/images/logos/thumbnail.webp",
+  metadataBase: new URL(SITE),
+  title: {
+    default: "Marseli | Café & Patisserie in HSR Layout, Bengaluru",
+    // Each page appends its own name: "Menu | Marseli ...".
+    template: "%s | Marseli, HSR Layout",
   },
+  description:
+    "European café and patisserie on 24th Main Road, HSR Layout, Bengaluru. Slow sourdough, handcrafted cheese, pastries and a brew bar. Open daily 8am to 11pm.",
+  applicationName: "Marseli",
+  authors: [{ name: "Chef Suresh Muppala" }],
+  alternates: { canonical: "/" },
+  icons: { icon: "/images/logos/thumbnail.webp" },
   openGraph: {
-    images: [
-      {
-        url: "/images/logos/thumbnail.webp",
-      },
-    ],
+    type: "website",
+    siteName: "Marseli — Café & Patisserie",
+    locale: "en_IN",
+    url: SITE,
+    title: "Marseli | Café & Patisserie in HSR Layout, Bengaluru",
+    description:
+      "Slow sourdough, handcrafted cheese, pastries and a brew bar on 24th Main Road, HSR Layout. Open daily 8am to 11pm.",
+    images: [{ url: "/images/logos/thumbnail.webp" }],
   },
   twitter: {
     card: "summary_large_image",
     images: ["/images/logos/thumbnail.webp"],
   },
+};
+
+/**
+ * What tells Google this is a cafe in HSR Layout rather than a page that
+ * mentions one. It feeds the opening hours, the address and the phone number
+ * into search results and the map panel.
+ *
+ * Every value here is one we can point at a source for. No price range and no
+ * latitude/longitude: both would be invented, and a wrong address on a
+ * cafe's own site is worse than an absent one -- Google cross-checks it
+ * against the Business Profile, and a mismatch costs local ranking.
+ */
+const STRUCTURED_DATA = {
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  name: "Marseli — Café & Patisserie",
+  url: SITE,
+  image: `${SITE}/images/logos/thumbnail.webp`,
+  description:
+    "European café and patisserie in HSR Layout, Bengaluru, serving slow sourdough, handcrafted cheese, pastries and speciality coffee.",
+  telephone: "+917090779933",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "24th Main Road, 1st Sector, HSR Layout",
+    addressLocality: "Bengaluru",
+    addressRegion: "Karnataka",
+    postalCode: "560102",
+    addressCountry: "IN",
+  },
+  openingHoursSpecification: [
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      opens: "08:00",
+      closes: "23:00",
+    },
+  ],
+  servesCuisine: ["European", "Bakery", "Coffee"],
+  hasMenu: `${SITE}/menu`,
+  acceptsReservations: `${SITE}/reserve`,
+  sameAs: ["https://www.instagram.com/marselicafe"],
 };
 
 export default function RootLayout({
@@ -43,6 +104,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${cormorant.variable} ${outfit.variable}`}>
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(STRUCTURED_DATA) }}
+        />
+      </head>
       <body suppressHydrationWarning>
         <AppProvider>
           {children}
