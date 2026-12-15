@@ -7,7 +7,7 @@ import { useApp } from "@/context/AppContext";
 import styles from "./Footer.module.css";
 
 export const Footer: React.FC = () => {
-  const { theme, setReserveOpen } = useApp();
+  const { theme } = useApp();
 
   return (
     <footer className={`${styles.footer} ${theme === "night" ? styles.night : ""}`}>
@@ -72,9 +72,6 @@ export const Footer: React.FC = () => {
             </a>
           </p>
           <div className={styles.footerLinks}>
-            <button onClick={() => setReserveOpen(true)} className={styles.footerLinkBtn} suppressHydrationWarning>
-              Reserve Table
-            </button>
             &bull;
             <Link href="/menu" className={styles.footerLink}>
               View Menu

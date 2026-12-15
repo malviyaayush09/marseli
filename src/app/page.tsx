@@ -6,7 +6,6 @@ import Link from "next/link";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { MenuDrawer } from "@/components/MenuDrawer";
-import { ReservationModal } from "@/components/ReservationModal";
 import { DayNightShowcase } from "@/components/DayNightShowcase";
 import { ReelsShowcase } from "@/components/ReelsShowcase";
 import { FeatureCategoryModal, FEATURE_CATEGORIES } from "@/components/FeatureCategoryModal";
@@ -14,7 +13,7 @@ import { useApp } from "@/context/AppContext";
 import styles from "./Home.module.css";
 
 export default function Home() {
-  const { theme, setReserveOpen } = useApp();
+  const { theme } = useApp();
   const [isFeatureModalOpen, setFeatureModalOpen] = useState(false);
   const [selectedCategoryIndex, setSelectedCategoryIndex] = useState(0);
   const featureTrackRef = useRef<HTMLDivElement>(null);
@@ -59,7 +58,6 @@ export default function Home() {
     <>
       <Navbar />
       <MenuDrawer />
-      <ReservationModal />
       <FeatureCategoryModal
         isOpen={isFeatureModalOpen}
         initialCategoryIndex={selectedCategoryIndex}
@@ -101,7 +99,6 @@ export default function Home() {
 
             <div className={styles.heroBtns}>
               <Link href="/menu" className="btn-primary">Explore The Menu &rsaquo;</Link>
-              <button onClick={() => setReserveOpen(true)} className="btn-gold">Reserve a Table</button>
             </div>
           </div>
 
@@ -265,7 +262,7 @@ export default function Home() {
                   &mdash; Marseli
                 </p>
               </div>
-              <button onClick={() => setReserveOpen(true)} className="btn-primary">Book Your Table Now</button>
+              <a href="tel:+917090779933" className="btn-primary">Call to Book &mdash; +91 70907 79933</a>
             </div>
           </div>
         </section>

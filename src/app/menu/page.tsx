@@ -5,7 +5,6 @@ import Image from "next/image";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { MenuDrawer } from "@/components/MenuDrawer";
-import { ReservationModal } from "@/components/ReservationModal";
 import { useApp } from "@/context/AppContext";
 import menuData from "@/data/menu.json";
 import { getMenuImage } from "@/data/menuImages";
@@ -105,7 +104,6 @@ export default function MenuPage() {
     <>
       <Navbar />
       <MenuDrawer />
-      <ReservationModal />
 
       <main className={`${styles.menuMain} ${theme === "night" ? styles.night : ""}`}>
         {/* Banner */}

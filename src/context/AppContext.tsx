@@ -27,8 +27,6 @@ interface AppContextType {
   clearSelection: () => void;
   isCartOpen: boolean;
   setCartOpen: (open: boolean) => void;
-  isReserveOpen: boolean;
-  setReserveOpen: (open: boolean) => void;
 }
 
 const AppContext = createContext<AppContextType | undefined>(undefined);
@@ -37,7 +35,6 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const [theme, setTheme] = useState<"day" | "night">("day");
   const [selectedItems, setSelectedItems] = useState<SelectedItem[]>([]);
   const [isCartOpen, setCartOpen] = useState(false);
-  const [isReserveOpen, setReserveOpen] = useState(false);
 
   // Sync theme to document element
   useEffect(() => {
@@ -112,8 +109,6 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         clearSelection,
         isCartOpen,
         setCartOpen,
-        isReserveOpen,
-        setReserveOpen,
       }}
     >
       {children}

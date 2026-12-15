@@ -94,7 +94,6 @@ const STRUCTURED_DATA = {
   ],
   servesCuisine: ["European", "Bakery", "Coffee"],
   hasMenu: `${SITE}/menu`,
-  acceptsReservations: `${SITE}/reserve`,
   sameAs: [
     "https://www.instagram.com/marselicafe",
     "https://facebook.com/marselicafe",

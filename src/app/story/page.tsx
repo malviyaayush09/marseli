@@ -6,18 +6,16 @@ import Link from "next/link";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { MenuDrawer } from "@/components/MenuDrawer";
-import { ReservationModal } from "@/components/ReservationModal";
 import { useApp } from "@/context/AppContext";
 import styles from "./Story.module.css";
 
 export default function StoryPage() {
-  const { theme, setReserveOpen } = useApp();
+  const { theme } = useApp();
 
   return (
     <>
       <Navbar />
       <MenuDrawer />
-      <ReservationModal />
 
       <main className={`${styles.storyMain} ${theme === "night" ? styles.night : ""}`}>
         {/* Banner Section */}
@@ -149,9 +147,6 @@ export default function StoryPage() {
                 Come for the fresh sourdough smell, stay for the music and slow conversations. We would love to share our table with you.
               </p>
               <div className={styles.ctaButtons}>
-                <button onClick={() => setReserveOpen(true)} className="btn-primary">
-                  Book a Table
-                </button>
                 <Link href="/menu" className="btn-gold">
                   Explore Menu
                 </Link>
